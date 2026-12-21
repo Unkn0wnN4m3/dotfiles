@@ -76,7 +76,7 @@ env:
     value: '{{ .Home }}\.config\powershell'
     if: eq .OS "windows"
   - name: NVIM_THEME
-    value: "catppuccin-nvim"
+    value: "everforest"
   - name: NEOVIDE_OPENGL
     value: 1
     persist: true
