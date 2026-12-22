@@ -41,10 +41,18 @@ return {
     end,
   },
   {
+    "neanias/everforest-nvim",
+    version = false,
+    lazy = true,
+    config = function()
+      require("everforest").setup({})
+    end,
+  },
+  {
     "LazyVim/LazyVim",
     opts = function(_, opts)
       local theme = vim.env.NVIM_THEME
-      local valid_themes = { "tokyonight", "catppuccin-nvim", "solarized-osaka", "rose-pine", "mellow" }
+      local valid_themes = { "tokyonight", "catppuccin-nvim", "solarized-osaka", "rose-pine", "mellow", "everforest" }
 
       if vim.tbl_contains(valid_themes, theme) then
         opts.colorscheme = theme
